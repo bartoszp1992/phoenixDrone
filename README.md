@@ -37,7 +37,7 @@ resource GYRO_CS 1 B00
 # 3D printing
 elements | material | walls | infill | pattern | estimated mass |
 | - | - | - | - | - | - |
-| body | PP | 2 | 5 | gyroid | 2x60g |
+| body | PA12 | 1 | 8 | gyroid | 2x50g |
 | wings | PP | 1 | 8 | gyroid | 2x33g |
 | nose | PP | 2 | 5 | gyroid | 46g |
 | tail | PP | 2 | 5 | gyroid | 42g |
@@ -45,7 +45,7 @@ elements | material | walls | infill | pattern | estimated mass |
 | shield | PA12 | 1 | 8 | gyroid | 12g |
 | cover | PA12 | 1 | 8 | gyroid | 10g |
 | mountings | PA12 | 2 | 100 | --- | 15g |
-| SUM |  |  |  |  | 330g |
+| SUM |  |  |  |  | 310g |
 
 
 
