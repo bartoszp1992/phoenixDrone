@@ -1,3 +1,4 @@
+# FC config
 ```
 resource BEEPER 1 A15
 resource MOTOR 1 A00        / FREED
@@ -31,7 +32,20 @@ resource FLASH_CS 1 C06
 resource OSD_CS 1 A08
 resource GYRO_EXTI 1 A04
 resource GYRO_CS 1 B00
-````
+```
+
+# 3D printing
+elements | material | walls | infill | pattern | estimated mass |
+| - | - | - | - | - | - |
+| body | PP | 2 | 5 | gyroid | 2x60g |
+| wings | PP | 1 | 8 | gyroid | 2x33g |
+| nose | PP | 2 | 5 | gyroid | 46g |
+| tail | PP | 2 | 5 | gyroid | 42g |
+| ail/ele | PA12 | 1 | 5 | gyroid | 19g |
+| shield | PA12 | 1 | 8 | gyroid | 12g |
+| cover | PA12 | 1 | 8 | gyroid | 10g |
+| mountings | PA12 | 2 | 100 | --- | 15g |
+| SUM |  |  |  |  | 330g |
 
 
 
